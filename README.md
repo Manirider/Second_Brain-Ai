@@ -17,7 +17,6 @@
   </p>
 </div>
 
----
 
 ## 🚀 Overview
 
@@ -27,7 +26,6 @@ By orchestrating **Dockerized Ollama**, **LiteLLM** (as an API Gateway), and den
 
 Whether performing root-cause analysis on production mistakes, synthesizing system design fundamentals, or generating FAANG-level interview questions based strictly on historical engineering notes, this system operates entirely locally with **zero internet-bound API dependencies**.
 
----
 
 ## ⚡ Key Features
 
@@ -37,7 +35,6 @@ Whether performing root-cause analysis on production mistakes, synthesizing syst
 - **Automated Data Governance:** CI/CD-like telemetry dashboards built with `DataviewJS` to flag orphaned notes, missing YAML metadata, and track vault velocity.
 - **Privacy-First Inference:** 100% offline, locally-hosted `llama3.2` models orchestrated via Docker Compose.
 
----
 
 ## 🏗 Architecture & System Design
 
@@ -58,8 +55,6 @@ The query lifecycle involves precise coordination between the frontend UI, the v
 - `litellm-proxy`: The enterprise API gateway routing traffic and authenticating requests via `sk-litellm-second-brain`.
 - `ollama-model-puller`: An ephemeral initialization container that declaratively ensures models are pulled and cached on startup.
 
----
-
 ## 📂 Repository Structure
 
 ```text
@@ -76,8 +71,6 @@ The query lifecycle involves precise coordination between the frontend UI, the v
  ┣ 📜 litellm_config.yaml    # API Gateway routing rules
  ┗ 📜 Dashboard.md           # Master telemetry and system control center
 ```
-
----
 
 ## 🛠 Setup & Installation
 
@@ -103,7 +96,6 @@ curl -H "Authorization: Bearer sk-litellm-second-brain" http://localhost:4000/mo
    - Key: `sk-litellm-second-brain`
 4. Run `Smart Connections: Rebuild Smart Connections` from the command palette to generate the initial vector embeddings.
 
----
 
 ## 🧪 Semantic Testing & AI Workflows
 
@@ -115,14 +107,10 @@ Once the vector index is built, you can run complex analytical prompts against t
 | **Generative Review** | *"Generate 3 hard revision questions based strictly on my Binary Search notes."* | Acts as a strict FAANG interviewer referencing edge cases you personally documented. |
 | **Graph Exploration** | *"Which concepts are semantically related to System Design but lack direct links?"* | Discovers "hidden" knowledge bridges in the high-dimensional vector space. |
 
----
-
 ## 🔮 Future Roadmap
 - [ ] **GraphRAG Integration:** Upgrade the semantic index to include knowledge graph relationships for multi-hop reasoning.
 - [ ] **Agentic Background Workflows:** Implement a local Python agent to auto-tag and categorize orphaned notes overnight.
 - [ ] **Hybrid Search:** Combine sparse (BM25 keyword) and dense (Vector) search for optimal retrieval precision.
-
----
 
 ## 👨‍💻 Author
 
