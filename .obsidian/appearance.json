@@ -1,0 +1,13 @@
+{
+  "accentColor": "#7c3aed",
+  "cssTheme": "",
+  "theme": "obsidian",
+  "interfaceFontFamily": "Inter, sans-serif",
+  "textFontFamily": "Inter, sans-serif",
+  "monospaceFontFamily": "JetBrains Mono, monospace",
+  "enabledCssSnippets": [
+    "cyber-brain"
+  ],
+  "baseFontSize": 16,
+  "translucency": false
+}

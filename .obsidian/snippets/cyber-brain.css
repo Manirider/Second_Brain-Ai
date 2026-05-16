@@ -1,0 +1,127 @@
+/* Cyber Brain Aesthetic - Elite Engineering Theme */
+body {
+    --bg1: #0f111a;
+    --bg2: #1a1c29;
+    --bg3: #232738;
+    --tx1: #e0e6ed;
+    --tx2: #94a3b8;
+    --tx3: #64748b;
+    --hl1: #7c3aed; /* Purple */
+    --hl2: #3b82f6; /* Blue */
+    --hl3: #10b981; /* Emerald */
+    --er1: #ef4444; /* Red for mistakes */
+    --font-text: 'Inter', -apple-system, sans-serif;
+    --font-monospace: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+.theme-dark {
+    --background-primary: var(--bg1);
+    --background-secondary: var(--bg2);
+    --background-secondary-alt: var(--bg3);
+    --text-normal: var(--tx1);
+    --text-muted: var(--tx2);
+    --text-faint: var(--tx3);
+    --interactive-accent: var(--hl1);
+    --interactive-accent-hover: var(--hl2);
+    --text-selection: rgba(124, 58, 237, 0.3);
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--tx1);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+h1 {
+    color: var(--hl1);
+    border-bottom: 2px solid var(--bg3);
+    padding-bottom: 0.2em;
+}
+
+h2 {
+    color: var(--hl2);
+}
+
+/* Callouts - Styling alerts */
+.callout[data-callout="note"] {
+    --callout-color: 124, 58, 237;
+    --callout-icon: lucide-info;
+}
+
+.callout[data-callout="caution"] {
+    --callout-color: 239, 68, 68;
+    background-color: rgba(239, 68, 68, 0.1);
+    border-left: 4px solid var(--er1);
+}
+
+.callout[data-callout="tip"] {
+    --callout-color: 16, 185, 129;
+    border-left: 4px solid var(--hl3);
+}
+
+/* Code Blocks */
+.markdown-preview-view code, .cm-s-obsidian .HyperMD-codeblock {
+    font-family: var(--font-monospace);
+    font-size: 0.9em;
+}
+
+.markdown-preview-view pre code {
+    background-color: var(--bg2);
+    border: 1px solid var(--bg3);
+    border-radius: 6px;
+}
+
+/* Links */
+a.internal-link {
+    color: var(--hl2);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a.internal-link:hover {
+    color: var(--hl1);
+    text-decoration: underline;
+}
+
+/* Tags */
+a.tag {
+    background-color: rgba(124, 58, 237, 0.15);
+    color: #a78bfa;
+    border-radius: 4px;
+    padding: 2px 6px;
+    font-size: 0.85em;
+    border: 1px solid rgba(124, 58, 237, 0.3);
+    transition: all 0.2s ease;
+}
+
+a.tag:hover {
+    background-color: rgba(124, 58, 237, 0.3);
+    border-color: var(--hl1);
+}
+
+/* Tables */
+.markdown-rendered table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 1.5em 0;
+}
+
+.markdown-rendered th {
+    background-color: var(--bg2);
+    color: var(--tx1);
+    font-weight: 600;
+    text-align: left;
+    padding: 12px;
+    border-bottom: 2px solid var(--bg3);
+}
+
+.markdown-rendered td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--bg3);
+    color: var(--tx2);
+}
+
+.markdown-rendered tr:hover td {
+    background-color: rgba(255, 255, 255, 0.02);
+}

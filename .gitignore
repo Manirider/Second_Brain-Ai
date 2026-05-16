@@ -1,0 +1,27 @@
+# Obsidian workspace cache (machine-specific)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Smart Connections local index (rebuilt on each machine)
+.smart-env/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Docker dev artifacts
+*.log
+
+# Node/Python tooling if added
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.local
+
+
+
+
+# Ignore Smart Environment folder
+.smart-env

@@ -1,0 +1,20 @@
+{
+  "livePreview": true,
+  "showLineNumber": true,
+  "vimMode": false,
+  "spellcheck": true,
+  "readableLineLength": true,
+  "strictLineBreaks": false,
+  "showFrontmatter": true,
+  "foldHeading": true,
+  "foldIndent": true,
+  "showIndentGuide": true,
+  "tabSize": 4,
+  "defaultViewMode": "preview",
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "current",
+  "newLinkFormat": "relative",
+  "useMarkdownLinks": false,
+  "promptDelete": true,
+  "trashOption": "local"
+}

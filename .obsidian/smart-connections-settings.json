@@ -1,0 +1,17 @@
+{
+  "api_key": "sk-litellm-second-brain",
+  "api_host": "http://localhost:4000/v1",
+  "model": "llama3.2",
+  "embedding_model": "nomic-embed-text",
+  "custom_prompts": {
+    "system": "You are a ruthless but polite FAANG-level Staff Engineer and Knowledge Systems Architect. You are querying my local engineering knowledge base. Do not hallucinate. Cite specific files when answering."
+  },
+  "log_level": "info",
+  "chunk_size": 1000,
+  "chunk_overlap": 200,
+  "exclude_folders": [
+    "assets",
+    ".obsidian"
+  ],
+  "auto_sync": true
+}
