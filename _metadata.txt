@@ -1,0 +1,8 @@
+Repository: Second_Brain-Ai
+Description: Production-grade local AI-powered semantic knowledge operating system implementing Retrieval-Augmented Generation (RAG), vector embeddings, and contextual AI reasoning using Obsidian and Ollama.
+Topics: portfolio-project
+
+GitHub Settings Updates:
+1. Go to https://github.com/Manirider/Second_Brain-Ai/settings
+2. Update the Description field to: Production-grade local AI-powered semantic knowledge operating system implementing Retrieval-Augmented Generation (RAG), vector embeddings, and contextual AI reasoning using Obsidian and Ollama.
+3. Add the following tags under Topics: portfolio-project
